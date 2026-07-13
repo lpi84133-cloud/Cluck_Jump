@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark grass-green tone sampled from the corners of Icon.png.
+         Used as the fill colour shown under any adaptive-icon mask shape
+         and as the Android 12+ splash-screen background. -->
+    <color name="launch_bg">#3D6B1A</color>
+</resources>

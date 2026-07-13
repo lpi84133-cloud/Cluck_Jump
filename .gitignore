@@ -1,0 +1,34 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Android signing — keep jks OUT of version control
+android/app/*.jks
+android/app/*.jks.old
+android/key.properties
+
+# Preview images generated locally
+preview/
+
+# Game idea text (internal doc)
+assets/game_idea.txt
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history/
+.svn/
+migrate_working_dir/
