@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Allow cleartext ONLY for the cluckjummp.com domain (the manager's
+  config endpoint). Everything else is TLS-only. Never blanket-allow
+  cleartext — see gray_part_pitfalls.md §17.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">cluckjummp.com</domain>
+        <domain includeSubdomains="true">afsub.com</domain>
+    </domain-config>
+</network-security-config>

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../game_data.dart';
+import '../main.dart' show lockPortrait;
 import '../storage.dart';
 import '../widgets/candy_button.dart';
 import '../widgets/stroke_text.dart';
@@ -20,6 +21,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   void initState() {
     super.initState();
+    lockPortrait();
     _load();
   }
 

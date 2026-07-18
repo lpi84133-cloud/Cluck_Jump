@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "340035501638",
+    "project_id": "cluck-jump-6a90c",
+    "storage_bucket": "cluck-jump-6a90c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340035501638:android:2c259a4616e34426f0d447",
+        "android_client_info": {
+          "package_name": "com.cluckjump.cluckjumpgame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2yegclRTwsdYJDKiE6cJnma_bd7qQVQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -75,4 +75,12 @@ class AppAssets {
 
   static const String verticalLoading = 'assets/Vertical_Loading_Screen.webp';
   static const String horizontalLoading = 'assets/Horizontal_Loading_Screen.webp';
+
+  // Gray-flow stage backgrounds (orientation-aware).
+  static const String verticalNoWifi = 'assets/Vertical_Nowifi_Screen.webp';
+  static const String horizontalNoWifi = 'assets/Horizontal_Nowifi_Screen.webp';
+  static const String verticalNotifications =
+      'assets/Vertical_Notifications_Screen.webp';
+  static const String horizontalNotifications =
+      'assets/Horizontal_Notifications_Screen.webp';
 }
